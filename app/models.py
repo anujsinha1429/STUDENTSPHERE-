@@ -4,12 +4,12 @@ from flask_login import UserMixin
 class User(db.Model,UserMixin):
     id=db.Column(db.Integer,primary_key=True)
     username=db.Column(db.String(20),unique=True,nullable=False)
-    password=db.Column(db.String(30),nullable=False)
-    section=db.Column(db.String(5),nullable=False)
+    password=db.Column(db.String(300),nullable=False)
+    section=db.Column(db.String(10),nullable=False)
 
 class Timetable(db.Model):
     id=db.Column(db.Integer,primary_key=True)
-    section=db.Column(db.String(20),nullable=False)
+    section=db.Column(db.String(10),nullable=False)
     day=db.Column(db.String(20),nullable=False)
     subject = db.Column(db.String(50), nullable=False)
     slot = db.Column(db.String(20), nullable=False)
