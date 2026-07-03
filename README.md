@@ -20,7 +20,7 @@ It helps students manage attendance, analyze performance, and stay organized wit
   Secure Login & Registration
 
 * 📱 **Responsive Design**
-  Works smoothly on desktop and mobile devices
+  Works smoothly on desktop and mobile devices...
 
 ---
 
