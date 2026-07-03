@@ -17,7 +17,7 @@ It helps students manage attendance, analyze performance, and stay organized wit
   Manage holidays, events, and academic schedules
 
 * 🔐 **Authentication System**
-  Secure Login & Registration
+  Secure Login & Registration....
 
 * 📱 **Responsive Design**
   Works smoothly on desktop and mobile devices...
