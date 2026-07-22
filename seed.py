@@ -6,6 +6,9 @@ from run import app
 
 with app.app_context():
    db.create_all()
+   Timetable.query.delete()
+   Holiday.query.delete()
+   db.session.commit()
 
    timetable_data = {
     "25E1H2": {
